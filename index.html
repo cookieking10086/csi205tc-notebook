@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My coursework notebook on sockets, word counting and machine learning.">
+  <title>My computing notebook</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="words.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a href="#main" class="brand">Computing notebook</a><nav aria-label="Main navigation"><a href="#experiments">Experiments</a><a href="#word-count">Word counter</a></nav></header>
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <div><p class="subject">Networking and distributed computing</p>
+        <h1 id="intro-title">My computing notebook</h1>
+        <p class="lede">I use small experiments to explore how programs send video, count words and learn from measurements.</p>
+      </div>
+      <figure><img src="motion.jpg" width="384" height="216" alt="A moving point on a wave in frame 23 of the socket video experiment.">
+        <figcaption>A frame received by the TCP video client.</figcaption></figure>
+    </section>
+    <section id="experiments" aria-labelledby="experiments-title">
+      <h2 id="experiments-title">Experiments</h2>
+      <div class="projects">
+        <article><h3>Video over sockets</h3><p>All 48 frames arrived in the clean loopback trials. Leaving out one UDP fragment in four different frames reduced the playable count to 44.</p></article>
+        <article><h3>Counting in parallel</h3><p>I checked the Java and Python tokenizers against my Python word count. The corpus has 113,600 word occurrences and 48 distinct words.</p></article>
+        <article><h3>Learning from Iris</h3><p>My reference decision tree classified 28 of 30 held-out flowers correctly. The two errors exchanged versicolor and virginica.</p></article>
+      </div>
+    </section>
+    <section id="word-count" aria-labelledby="word-title">
+      <h2 id="word-title">Try the word counter</h2>
+      <p>Each run of English letters counts as one word. Uppercase and lowercase letters match.</p>
+      <form id="counter"><label for="passage">Text to count</label>
+        <textarea id="passage" rows="2" maxlength="2000">Spark spark, Hadoop!</textarea>
+        <button type="submit">Count words</button>
+      </form><output id="counts" for="passage" aria-live="polite">spark × 2 · hadoop × 1</output>
+    </section>
+  </main>
+  <footer>CSI205TC · Personal coursework notebook</footer>
+</body>
+</html>
